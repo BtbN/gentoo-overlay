@@ -14,7 +14,8 @@ SLOT="0"
 RESTRICT="bindist mirror strip test"
 PROPERTIES="live"
 
-# Needed by the Electron app the bootstrapper installs into $HOME
+# Needed by the apps the bootstrapper installs into $HOME:
+# the Electron host and Phoenix, which dlopens most of its libraries
 RDEPEND="
 	>=app-accessibility/at-spi2-core-2.46.0:2
 	dev-libs/expat
@@ -24,17 +25,21 @@ RDEPEND="
 	dev-libs/wayland
 	media-libs/alsa-lib
 	media-libs/fontconfig
+	media-libs/libpulse
+	media-libs/libva
 	media-libs/mesa[gbm(+)]
+	media-libs/vulkan-loader
+	media-video/pipewire
 	net-print/cups
 	sys-apps/dbus
 	sys-apps/util-linux
 	sys-libs/glibc
 	virtual/libudev
 	x11-libs/cairo
-	x11-libs/libdrm
-	x11-libs/libnotify
 	x11-libs/gdk-pixbuf:2
 	x11-libs/gtk+:3
+	x11-libs/libdrm
+	x11-libs/libnotify
 	x11-libs/libX11
 	x11-libs/libXScrnSaver
 	x11-libs/libXcomposite
@@ -45,7 +50,7 @@ RDEPEND="
 	x11-libs/libXi
 	x11-libs/libXrandr
 	x11-libs/libxcb
-	x11-libs/libxkbcommon
+	x11-libs/libxkbcommon[X]
 	x11-libs/libxshmfence
 	x11-libs/pango
 "
