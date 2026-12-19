@@ -20,6 +20,7 @@ RDEPEND="
 	>=app-accessibility/at-spi2-core-2.46.0:2
 	dev-libs/expat
 	dev-libs/glib:2
+	media-libs/gstreamer:1.0
 	dev-libs/nspr
 	dev-libs/nss
 	dev-libs/wayland
