@@ -21,6 +21,7 @@ RDEPEND="
 	dev-libs/expat
 	dev-libs/glib:2
 	media-libs/gstreamer:1.0
+	media-plugins/gst-plugins-meta:1.0
 	dev-libs/nspr
 	dev-libs/nss
 	dev-libs/wayland
